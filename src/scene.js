@@ -14,7 +14,7 @@ export function createScene(host, { onChange, onContextLost }) {
   const canvas = renderer.domElement;
   canvas.tabIndex = 0;
   canvas.setAttribute('role', 'img');
-  canvas.setAttribute('aria-label', '3D-модель открытой пачки Chapman Red. Стрелки — вращение, плюс и минус — масштаб, Home — начальный вид.');
+  canvas.setAttribute('aria-label', '3D-модель открытой пачки Chapman Red. Стрелки - вращение, плюс и минус - масштаб, Home - начальный вид.');
   canvas.setAttribute('aria-describedby', 'gesture-hint');
   host.append(canvas);
 
